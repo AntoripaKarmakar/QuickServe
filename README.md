@@ -30,7 +30,7 @@ QuickServe is a premium local service booking platform built with **Spring Boot*
 - Track booking status in real time (Pending → Approved → Completed)
 - Cancel pending bookings
 - JWT-based authentication
-- AI-powered chatbot assistant (Gemini API)/////////
+- AI-powered chatbot assistant (Gemini API)
 
 ### 🧑‍🔧 Provider Side
 - Register as a service provider with email confirmation
